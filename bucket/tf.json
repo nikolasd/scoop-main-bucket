@@ -1,16 +1,16 @@
 {
-    "version": "2.14.2",
+    "version": "2.15.0",
     "description": "Less verbose and more shell-friendly Terraform.",
     "homepage": "https://github.com/dex4er/tf",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dex4er/tf/releases/download/v2.14.2/tf-windows-amd64.exe#/tf.exe",
-            "hash": "a4aaaf7efedf1369c1322eccbd5be0500703f834dff307977e16b3ba7691ee5e"
+            "url": "https://github.com/dex4er/tf/releases/download/v2.15.0/tf-windows-amd64.exe#/tf.exe",
+            "hash": "d2b79ff4f9b83b952d6d2643c2551751b08a95d363f2de272173dbffa223e7ff"
         },
         "arm64": {
-            "url": "https://github.com/dex4er/tf/releases/download/v2.14.2/tf-windows-arm64.exe#/tf.exe",
-            "hash": "7aae12b829ad474ebabd45c37b57cdbd9c3ff89a4647bc9aaf19b3225ded70bd"
+            "url": "https://github.com/dex4er/tf/releases/download/v2.15.0/tf-windows-arm64.exe#/tf.exe",
+            "hash": "6b3b5dcccb57be11e9edd2a27e3b22661af8e1092d8f88856b66234cd8511615"
         }
     },
     "bin": "tf.exe",
